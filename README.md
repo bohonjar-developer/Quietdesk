@@ -8,4 +8,4 @@ Public website for Quietdesk and ClipNotes, hosted free on GitHub Pages.
 - `terms/`: terms & refund policy
 - `assets/`: styles, logo, screenshots, demo videos
 
-The support email appears as `CONTACT_EMAIL` until it's replaced.
+Support email: set in each page (swap before launch if it changes).
