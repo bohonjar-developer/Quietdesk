@@ -14,8 +14,9 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="../index.html"><img src="../assets/img/quietdesk.svg" alt="">Quietdesk</a>
-  <nav class="links"><a href="../clipnotes/index.html">ClipNotes</a><a href="../clipnotes/index.html#pricing">Pricing</a><a class="hide-sm" href="mailto:jaredcappa.dev@gmail.com">Contact</a></nav>
+  <nav class="links"><a href="../index.html#products">Products</a><a href="../index.html#about">About</a><a href="mailto:jaredcappa.dev@gmail.com">Contact</a></nav>
 </div></header>
+<div class="subnav"><div class="wrap"><a class="sub-brand" href="../clipnotes/index.html"><img src="../assets/img/clipnotes.svg" alt="">ClipNotes</a><nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav><a class="btn primary sm" href="#" aria-disabled="true" title="Launching on the Chrome Web Store soon">Add to Chrome · soon</a></div></div>
 
 <main>
 <section class="hero"><div class="wrap split">
@@ -38,7 +39,7 @@
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="features"><div class="wrap">
   <div class="center"><div class="eyebrow">Features</div><h2>Everything you need, nothing you don't</h2></div>
   <div class="grid3" style="margin-top:34px">
     <div class="card"><div class="icon">⏱️</div><h3>Timestamped notes</h3><p>Every note saves the exact moment. Click it to jump back. Markers appear right on the video's progress bar.</p></div>
@@ -85,7 +86,7 @@
   <p style="color:var(--muted);font-size:14px;margin-top:22px">Payments are handled securely by Stripe through ExtensionPay. Prices in USD. See our <a href="../terms/index.html#refunds">refund policy</a>.</p>
 </div></section>
 
-<section><div class="wrap narrow">
+<section id="faq"><div class="wrap narrow">
   <h2 class="center">Questions</h2>
   <details><summary>Where are my notes stored?</summary><p>In your own browser on your computer. ClipNotes doesn't upload your notes anywhere. You can make a backup file from the study guide at any time.</p></details>
   <details><summary>Does it work on every YouTube video?</summary><p>Yes, any video on youtube.com, including in theater mode and full screen.</p></details>
@@ -102,9 +103,10 @@ document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('[data-y]').forEach(e=>e.hidden=!y);
 });
 </script>
-<footer><div class="wrap">
-  <div>© 2026 Quietdesk. Small tools for focused work.</div>
-  <div><a href="../clipnotes/index.html">ClipNotes</a><a href="../privacy/index.html">Privacy</a><a href="../terms/index.html">Terms &amp; refunds</a><a href="mailto:jaredcappa.dev@gmail.com">Contact</a></div>
+<footer><div class="wrap foot">
+  <div class="foot-brand"><a class="brand" href="../index.html"><img src="../assets/img/quietdesk.svg" alt="">Quietdesk</a><p>Small, calm tools for focused work.</p><p class="copy">© 2026 Quietdesk</p></div>
+  <div class="foot-col"><h4>Products</h4><a href="../clipnotes/index.html">ClipNotes for Chrome</a><span class="soon">More coming soon</span></div>
+  <div class="foot-col"><h4>Company</h4><a href="../index.html#about">About</a><a href="mailto:jaredcappa.dev@gmail.com">Contact</a><a href="../privacy/index.html">Privacy</a><a href="../terms/index.html">Terms &amp; refunds</a></div>
 </div></footer>
 </body>
 </html>
